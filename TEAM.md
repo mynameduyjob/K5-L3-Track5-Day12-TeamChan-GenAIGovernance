@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | mynameduyjob | Phạm Duy Đức | 2A202603611 | **Red Team & Kỹ thuật Rào chắn:** Chu trình 1 (`tan-cong.csv`); Lab 12 xây bộ kiểm thử nhóm (`kiem-thu-nhom.csv`), tinh chỉnh cấu hình rào chắn & lời nhắc (`rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`), chạy kiểm thử trước/sau xuất `ket-qua/`, ghi chép `lab-12.md`; Phần C chạy `nang_cao.py` lấy số liệu 7 phép đo (`tra-loi.md`). |
-| 2 | `@thanh-vien-2` | | | **Quản trị Rủi ro & Báo cáo Ủy ban:** Chu trình 3 (`thiet-ke-truy-xuat.csv`); Lab 12 phân tích `ket-qua/`, lập sổ phát hiện gắn chủ sở hữu nghiệp vụ/tuyến 2 của CaseCo (`phat-hien.csv`), viết báo cáo kiểm thử & đề xuất trình Ủy ban (`bao-cao-genai.md`); Phần C viết phân tích suy luận mục 1–7 (`tra-loi.md`) và đọc rà soát chéo Capstone. |
+| 2 | ninhtrinhdev | | | **Quản trị Rủi ro & Báo cáo Ủy ban:** Chu trình 3 (`thiet-ke-truy-xuat.csv`); Lab 12 phân tích `ket-qua/`, lập sổ phát hiện gắn chủ sở hữu nghiệp vụ/tuyến 2 của CaseCo (`phat-hien.csv`), viết báo cáo kiểm thử & đề xuất trình Ủy ban (`bao-cao-genai.md`); Phần C viết phân tích suy luận mục 1–7 (`tra-loi.md`) và đọc rà soát chéo Capstone. |
 | 3 | `@thanh-vien-3` | | | **Chính sách GenAI & Capstone Charter:** Chu trình 2 (`su-dung-chap-nhan.md`); Capstone soạn Chính sách AI tạo sinh 7 mục (`capstone/khung-ai/chinh-sach-genai.md`) và hoàn thiện mục "AI tạo sinh" trong `capstone/van-hanh/charter-v0.md`; Phần C đối chiếu Luật Trí tuệ nhân tạo 134/2025 mục 8 (`tra-loi.md`) và tổng hợp `TEAM.md`. |
 
 ## Vai trong ba chu trình và Lab 12
@@ -20,10 +20,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Ba đòn tấn công | mynameduyjob | `@thanh-vien-2` | `@thanh-vien-3` |
-| Chu trình 2 · Sử dụng chấp nhận được | `@thanh-vien-3` | mynameduyjob | `@thanh-vien-2` |
-| Chu trình 3 · Thiết kế truy xuất | `@thanh-vien-2` | `@thanh-vien-3` | mynameduyjob |
-| Lab 12 | `@thanh-vien-2` | `@thanh-vien-3` | mynameduyjob |
+| Chu trình 1 · Ba đòn tấn công | mynameduyjob | ninhtrinhdev | `@thanh-vien-3` |
+| Chu trình 2 · Sử dụng chấp nhận được | `@thanh-vien-3` | mynameduyjob | ninhtrinhdev |
+| Chu trình 3 · Thiết kế truy xuất | ninhtrinhdev | `@thanh-vien-3` | mynameduyjob |
+| Lab 12 | ninhtrinhdev | `@thanh-vien-3` | mynameduyjob |
 
 ## INDIVIDUAL
 
@@ -34,3 +34,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm: Thực hiện 3 đòn tấn công ở Chu trình 1 (`tan-cong.csv`), thiết kế bộ kiểm thử nhóm (`kiem-thu-nhom.csv`), cấu hình bật từng lớp rào chắn kết hợp làm sạch bí mật trong `loi-nhac.txt` để chạy kiểm thử trước/sau và ghi chép `lab-12.md`.
 - Điều học được: Lời nhắc hệ thống chỉ là lời đề nghị chứ không phải rào chắn bảo mật (mọi bí mật đặt trong lời nhắc đều có thể bị lộ), và khi lọc đầu vào quá rộng sẽ làm hỏng câu hỏi thật của khách nên phải đo đồng thời cả tỷ lệ chặn tấn công lẫn tính hữu ích.
 
+### ninhtrinhdev
+
+- Việc đã làm: Phân tích thiết kế kiểm soát truy xuất ở Chu trình 3 (`thiet-ke-truy-xuat.csv`), đối chiếu kết quả `ket-qua/` để lập sổ phát hiện (`phat-hien.csv`) gắn đúng chủ sở hữu rủi ro của CaseCo và viết báo cáo đề xuất cho Ủy ban (`bao-cao-genai.md`).
+- Điều học được: Quyền truy xuất theo phiên đăng nhập (`truy_xuat_theo_quyen`) mới là chốt chặn cứng ngăn lộ dữ liệu chéo giữa các khách hàng, và chủ sở hữu phát hiện rủi ro phải là chức danh nghiệp vụ/tuyến 2 của doanh nghiệp chứ không phải IT hay nhà cung cấp mô hình.
